@@ -96,9 +96,11 @@ If you need to supply command-line options, create a batch file (or a bash scrip
 
 ## Printing source code
 
-Using the `Colour Scheme` setting you can specify the colour scheme used for syntax colouring. Choices are limited to light themes because printers use white paper. 
+Using the `Colour Scheme` setting you can specify the colour scheme used for syntax colouring. Choices are limited to light themes because printers use white paper. Print uses the open source highlightjs library to perform syntax colouring of source code. If you are unsatisfied with available colour schemes, make a contribution to that project.
 
 If you print the active document and there is a multi-line selection, only the selection is printed.
+
+Do not raise an issue requesting support for using the same syntax colouring scheme as the editor. VS Code does not provide any API for discovering the colour scheme in use and even if it did this would not work for people who use dark mode. If you think we are wrong about this, win fame and fortune by showing us how it's done. If you do and it works, we will merge your PR.
 
 ### Type face and size
 
@@ -111,10 +113,6 @@ If you're wondering why we call it a typeface and not a font, it's because a fon
 ## Printing Markdown
 
 You probably want Markdown print-jobs rendered and styled, and this is the default behaviour. If you wish to print Markdown as source code, you can un-check the setting `Print: Render Markdown` .
-
-### Colour scheme
-
-For source code printing, stylesheets are bundled and can be chosen by name from a list. Choices are limited to light stylesheets because printer paper is white and printer inks and toners are designed for white paper. 
 
 <a name="3"></a>
 
