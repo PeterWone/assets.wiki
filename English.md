@@ -19,11 +19,11 @@ There are a couple of ways you can print.
 		- Abbreviated (like `D:\...\containing-folder\file.ext`)
 		- Workspace relative 
 * Files can have their filepath appear as a heading at the start of the document.
-	- A setting determines whether to use relative or absolute file paths.
-	- Non-workspace files always use absolute.
+	- A setting determines whether to show relative or absolute file paths.
+	- Files from outside of the workspace always show absolute file paths.
 	- Absolute paths are converted to tilde paths when they are inside the user's home directory.
 * A setting determines whether a file path heading appears at the start of individually printed files.
-* Exclusion lists apply to both folder and file selections. The purpose of these is to ignore unprintable binary files.
+* Exclusion lists apply to both folder and file selections. The purpose of these is to skip unprintable binary files.
 
 Markdown documents can be rendered and styled. This is detailed in the Markdown section.
 
