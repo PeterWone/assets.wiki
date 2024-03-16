@@ -100,7 +100,7 @@ Using the `Colour Scheme` setting you can specify the colour scheme used for syn
 
 If you print the active document and there is a multi-line selection, only the selection is printed.
 
-Do not raise an issue requesting support for using the same syntax colouring scheme as the editor. VS Code does not provide any API for discovering the colour scheme in use and even if it did this would not work for people who use dark mode. If you think we are wrong about this, win fame and fortune by showing us how it's done. If you do and it works, we will merge your PR.
+Do not raise an issue requesting support for using the same syntax colouring scheme as the editor. VS Code does not provide any API for discovering the colour scheme in use and even if it did this would not work for people who use dark mode. If you think we are wrong about this, win fame and fortune by showing us how it's done. If it works, we will merge your PR.
 
 ### Type face and size
 
