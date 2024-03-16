@@ -5,8 +5,8 @@
 1. [General use](#1)
 2. [Customising your setup](#2)
 3. [Markdown](#3)
-5. [Printing other formats rendered](#4)
-6. [Troubleshooting](#5)
+4. [Printing other formats rendered](#4)
+5. [Troubleshooting](#5)
 
 <a name="1"></a>
 
@@ -120,6 +120,8 @@ You probably want Markdown print-jobs rendered and styled, and this is the defau
 
 For source code printing, stylesheets are bundled and can be chosen by name from a list. Choices are limited to light stylesheets because printer paper is white and printer inks and toners are designed for white paper. 
 
+<a name="3"></a>
+
 # Markdown
 
 ## Styling your markdown
@@ -204,13 +206,15 @@ If your need is urgent, you can patch extensions yourself.
 
 Patches like this will be lost at the next update for an extension, so if your patch was successful you may want to submit a PR to the publisher.
 
+<a name="4"></a>
+
 # Printing other formats rendered
 
 Issues have been logged requesting rendered printing of formats other than Markdown. Examples include sheet music from the ABC music markup, and Jupyter Notebooks. To support this without taking on the unmanageable burden of keeping up with every text based document format used with VS Code, we have exposed an API and published an SDK allowing the maintainers to incorporate printing into their preview capability.
 
 As a result, if you would like rendered printing for a particular format for which you already have an extension providing preview, raise an issue with the publisher of that extension. Explain your desire to print and refer them for printing and referring them to 
 
-<a name=""></a>
+<a name="5"></a>
 
 # Troubleshooting
 
