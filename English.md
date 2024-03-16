@@ -1,7 +1,3 @@
-# Using the Print extension
-
-# Contents
-
 1. [General use](#1)
 2. [Customising your setup](#2)
 3. [Markdown](#3)
