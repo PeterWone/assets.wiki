@@ -2,7 +2,7 @@
 <ul>
 <li><a href="English">English</a></li>
 <li><a href="中文（简体）">中文（简体）</a></li>
-<li><a href="日本語"></a>日本語</li>
+<li><a href="日本語">日本語</a></li>
 <li><a href="Español">Español</a></li>
 <li><a href="Português (Brasil)">Português (Brasil)</a></li>
 <li><a href="Русский">Русский</a></li>
