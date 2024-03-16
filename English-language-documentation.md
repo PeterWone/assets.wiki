@@ -1,5 +1,3 @@
-# General use
-
 * You can print the active document, by icon or context menu.
 * You can print a selection from the active document, by icon or context menu.
 * You can print one or more filse directly from the file explorer panel, by context menu on a folder, file or multi-selection of files.
@@ -16,51 +14,6 @@
 * Exclusion lists apply to both folder and file selections. The purpose of these is to ignore unprintable binary files.
 
 Markdown documents can be rendered and styled. This is detailed in the Markdown section.
-
-## Print the active document
-
-To print the active document just click the printer icon to the right of the document tabs. Make sure you don't have multiple lines of text selected. Otherwise, you'll print the selection, not the whole document. **Control for paper size, margins and page orientation is in the print dialog.**
-
-## Print a selection in the active document
-
-Select a multi-line block of text in the active document. Then either click the printer icon to the right of the document tabs or right-click on the selection and choose `Print` from the context menu. When the context menu appears, `Print` appears at (or near) the top, the bottom or nowhere depending on the setting `Print: Editor Context Menu Item Position` .
-
-Line numbers in your printout are aligned with the line numbers in the editor whether these are visible or not. So if you are discussing a line of code numbered 1145 in a code review and you open the file to amend it, typing `Ctrl+G` and then 1145 `[Enter]` will put your cursor directly on the line of code in question.
-
-## Print a file without opening it
-
-To print a file other than the active document, find it in the EXPLORER pane and right-click on it. In the file context menu `Print` always appears at or near the top of the menu. This prints the entire file.
-
-## Print all the files in a folder
-
-If you press `F1` and type `print folder` you will find that you can print all the printable files in the folder that contains the active document. A single print job is created with all the files separated by headings showing their names.
-
-
-
-# Customising your setup
-
-Most of these settings customise the user experience (icon, menu location etc). To find these settings, open VS Code's settings pane and either navigate to Extensions/Printing or just search for "printing".
-
-Here is a list of available setting names as they appear in the configuration file.
-
-* `print.alternateBrowser` : enable/disable an alternate browser
-* `print.browserPath` : the path to a web browser
-* `print.colourScheme` : the stylesheet used for colouring syntax
-* `print.editorContextMenuItemPosition` : the position of `Print` in the editor context menu
-* `print.editorTitleMenuButton` : show print button in the editor title menu
-* `print.fontSize` : the font size (options from 6 to 13 pt)
-* `print.formatMarkdown` : render Markdown as styled HTML when printing
-* `print.lineNumbers` : on, off or inherit (from editor)
-* `print.lineSpacing` : single, line-and-a-half or double spaced
-* `print.printAndClose` : after printing, close the browser
-* `print.folder.include`: pattern for files to include. Empty matches everything.
-* `print.folder.exclude`: patterns to exclude
-* `print.folder.maxFiles`: the maximum number of files for which content is rendered when printing a folder
-* `print.folder.maxLines`: files containing more lines than this threshold will be ignored
-* `print.logLevel`: controls the level of detail going into the log file
-* `print.filepathAsDocumentHeading`: controls use of the file path as a heading at the start of a document
-* `print.filepathAsDocumentTitle`: controls use of the file path as a document title (used by some browsers in the page header)
-* `print.filepathHeadingForIndividuallyPrintedDocuments`: controls whether the file path header appears at the start of individually printed documents
 
 ## Customising the user interface
 
