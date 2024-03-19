@@ -1,0 +1,24 @@
+{
+  "name": "assets.wiki",
+  "version": "1.0.0",
+  "description": "translation manager",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PeterWone/assets.wiki.git"
+  },
+  "author": "Peter Wone",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/PeterWone/assets.wiki/issues"
+  },
+  "homepage": "https://github.com/PeterWone/assets.wiki#readme",
+  "dependencies": {
+    "@octokit/core": "^6.0.1",
+    "@octokit/plugin-rest-endpoint-methods": "^11.0.1",
+    "marked": "^12.0.1"
+  }
+}

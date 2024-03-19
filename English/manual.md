@@ -1,3 +1,15 @@
+1. [General use](#1)
+2. [Customising your setup](#2)
+3. [Markdown](#3)
+4. [Printing other formats rendered](#4)
+5. [Troubleshooting](#5)
+
+<a name="1"></a>
+
+# General use
+
+There are a couple of ways you can print.
+
 * You can print the active document, by icon or context menu.
 * You can print a selection from the active document, by icon or context menu.
 * You can print one or more filse directly from the file explorer panel, by context menu on a folder, file or multi-selection of files.
@@ -14,6 +26,51 @@
 * Exclusion lists apply to both folder and file selections. The purpose of these is to ignore unprintable binary files.
 
 Markdown documents can be rendered and styled. This is detailed in the Markdown section.
+
+## Print the active document
+
+To print the active document just click the printer icon to the right of the document tabs. Make sure you don't have multiple lines of text selected. Otherwise, you'll print the selection, not the whole document. **Control for paper size, margins and page orientation is in the print dialog.**
+
+## Print a selection in the active document
+
+Select a multi-line block of text in the active document. Then either click the printer icon to the right of the document tabs or right-click on the selection and choose `Print` from the context menu. When the context menu appears, `Print` appears at (or near) the top, the bottom or nowhere depending on the setting `Print: Editor Context Menu Item Position` .
+
+Line numbers in your printout are aligned with the line numbers in the editor whether these are visible or not. So if you are discussing a line of code numbered 1145 in a code review and you open the file to amend it, typing `Ctrl+G` and then 1145 `[Enter]` will put your cursor directly on the line of code in question.
+
+## Print a file without opening it
+
+To print a file other than the active document, find it in the EXPLORER pane and right-click on it. In the file context menu `Print` always appears at or near the top of the menu. This prints the entire file.
+
+## Print all the files in a folder
+
+If you press `F1` and type `print folder` you will find that you can print all the printable files in the folder that contains the active document. A single print job is created with all the files separated by headings showing their names.
+
+<a name="2"></a>
+
+# Customising your setup
+
+Most of these settings customise the user experience (icon, menu location etc). To find these settings, open VS Code's settings pane and either navigate to Extensions/Printing or just search for "printing".
+
+Here is a list of available setting names as they appear in the configuration file.
+
+* `print.alternateBrowser` : enable/disable an alternate browser
+* `print.browserPath` : the path to a web browser
+* `print.colourScheme` : the stylesheet used for colouring syntax
+* `print.editorContextMenuItemPosition` : the position of `Print` in the editor context menu
+* `print.editorTitleMenuButton` : show print button in the editor title menu
+* `print.fontSize` : the font size (options from 6 to 13 pt)
+* `print.formatMarkdown` : render Markdown as styled HTML when printing
+* `print.lineNumbers` : on, off or inherit (from editor)
+* `print.lineSpacing` : single, line-and-a-half or double spaced
+* `print.printAndClose` : after printing, close the browser
+* `print.folder.include`: pattern for files to include. Empty matches everything.
+* `print.folder.exclude`: patterns to exclude
+* `print.folder.maxFiles`: the maximum number of files for which content is rendered when printing a folder
+* `print.folder.maxLines`: files containing more lines than this threshold will be ignored
+* `print.logLevel`: controls the level of detail going into the log file
+* `print.filepathAsDocumentHeading`: controls use of the file path as a heading at the start of a document
+* `print.filepathAsDocumentTitle`: controls use of the file path as a document title (used by some browsers in the page header)
+* `print.filepathHeadingForIndividuallyPrintedDocuments`: controls whether the file path header appears at the start of individually printed documents
 
 ## Customising the user interface
 
@@ -49,6 +106,8 @@ Typeface is determined by VS Code editor settings. If you see Fira Code on scree
 
 The _size_ of printed text is a Print setting because the size that works best on screen may not be the size that works best on paper. 
 
+If you're wondering why we call it a typeface and not a font, it's because a font is a particular typeface in a specific size and treatment. "12pt Times italic" is a font. "Times" is a typeface. It does not help that the Windows Font Picker (which _does_ pick a font, you have to specify typeface, size and treatment) mislabels the typeface as "Font".
+
 ## Printing Markdown
 
 You probably want Markdown print-jobs rendered and styled, and this is the default behaviour. If you wish to print Markdown as source code, you can un-check the setting `Print: Render Markdown` .
@@ -56,6 +115,8 @@ You probably want Markdown print-jobs rendered and styled, and this is the defau
 ### Colour scheme
 
 For source code printing, stylesheets are bundled and can be chosen by name from a list. Choices are limited to light stylesheets because printer paper is white and printer inks and toners are designed for white paper. 
+
+<a name="3"></a>
 
 # Markdown
 
@@ -141,11 +202,15 @@ If your need is urgent, you can patch extensions yourself.
 
 Patches like this will be lost at the next update for an extension, so if your patch was successful you may want to submit a PR to the publisher.
 
+<a name="4"></a>
+
 # Printing other formats rendered
 
 Issues have been logged requesting rendered printing of formats other than Markdown. Examples include sheet music from the ABC music markup, and Jupyter Notebooks. To support this without taking on the unmanageable burden of keeping up with every text based document format used with VS Code, we have exposed an API and published an SDK allowing the maintainers to incorporate printing into their preview capability.
 
 As a result, if you would like rendered printing for a particular format for which you already have an extension providing preview, raise an issue with the publisher of that extension. Explain your desire to print and refer them for printing and referring them to 
+
+<a name="5"></a>
 
 # Troubleshooting
 
